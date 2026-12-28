@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Wallet Shadow -->
+    <path
+        android:fillColor="#0A3326"
+        android:pathData="M 32,46 C 32,42.7 34.7,40 38,40 L 74,40 C 77.3,40 80,42.7 80,46 L 80,72 C 80,75.3 77.3,78 74,78 L 38,78 C 34.7,78 32,75.3 32,72 Z" />
+
+    <!-- Main Wallet Body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 30,44 C 30,40.7 32.7,38 36,38 L 72,38 C 75.3,38 78,40.7 78,44 L 78,70 C 78,73.3 75.3,76 72,76 L 36,76 C 32.7,76 30,73.3 30,70 Z" />
+
+    <!-- Wallet Inner Card Accent -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M 36,32 C 36,30.3 37.3,29 39,29 L 63,29 C 64.7,29 66,30.3 66,32 L 66,38 L 36,38 Z" />
+
+    <!-- Wallet Top Line Division -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M 30,48 L 78,48"
+        android:strokeColor="#E2E8F0"
+        android:strokeWidth="2" />
+
+    <!-- Wallet Right Clasp Flap -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M 60,50 L 78,50 C 79.1,50 80,50.9 80,52 L 80,64 C 80,65.1 79.1,66 78,66 L 60,66 Z" />
+
+    <!-- Gold Clasp Button -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 69,58 A 3.5,3.5 0 1 0 69,57.99 Z" />
+
+    <!-- Gold Dollar Coin (top-left accent) -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M 46,32 A 11,11 0 1 0 46,31.99 Z" />
+
+    <!-- Coin Border -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M 46,32 A 11,11 0 1 0 46,31.99 Z"
+        android:strokeColor="#D97706"
+        android:strokeWidth="1.5" />
+
+    <!-- Dollar Sign ($) on Coin -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M 46,25 L 46,39 M 42.5,27.5 C 42.5,27.5 48.5,26.5 48.5,30 C 48.5,33.5 43.5,33.5 43.5,36.5 C 43.5,39.5 49.5,38.5 49.5,38.5"
+        android:strokeColor="#0D4B38"
+        android:strokeLineCap="round"
+        android:strokeWidth="2" />
+
+</vector>
